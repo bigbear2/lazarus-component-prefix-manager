@@ -10,6 +10,8 @@ a stored prefix for that component class (e.g. `btn` for `TButton`, `edt` for
 `TEdit`, `lbl` for `TLabel`), so that generated component names follow a
 consistent naming convention.
 
+![Preview](https://raw.githubusercontent.com/bigbear2/lazarus-component-prefix-manager/refs/heads/main/preview.jpg)
+
 ---
 
 ## What it does
@@ -152,6 +154,8 @@ Quando rinomini un componente, la maschera può ora proporre e applicare
 automaticamente un prefisso memorizzato per quella classe di componente (es.
 `btn` per `TButton`, `edt` per `TEdit`, `lbl` per `TLabel`), in modo che i nomi
 generati seguano una convenzione di denominazione coerente.
+
+![Preview](https://raw.githubusercontent.com/bigbear2/lazarus-component-prefix-manager/refs/heads/main/preview.jpg)
 
 ---
 

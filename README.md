@@ -96,8 +96,8 @@ correctly.
 
 1. Locate the Lazarus source tree (e.g. `C:\lazarus`).
 2. Replace the original files in the IDE source tree:
-   - `ide\askcompnamedlg.pas`
-   - `ide\askcompnamedlg.lfm`
+   - `designer\askcompnamedlg.pas`
+   - `designer\askcompnamedlg.lfm`
 3. Rebuild the IDE (e.g. **Tools → Configure Build Lazarus**, or
    `make` / `lazbuild` as appropriate for your setup).
 4. Restart Lazarus.
@@ -243,8 +243,8 @@ correttamente quello vecchio.
 
 1. Individua il sorgente di Lazarus (es. `C:\lazarus`).
 2. Sostituisci i file originali nell'albero sorgente dell'IDE:
-   - `ide\askcompnamedlg.pas`
-   - `ide\askcompnamedlg.lfm`
+   - `designer\askcompnamedlg.pas`
+   - `designer\askcompnamedlg.lfm`
 3. Ricompila l'IDE (es. **Strumenti → Configura compilazione Lazarus**, oppure
    `make` / `lazbuild` secondo la tua configurazione).
 4. Riavvia Lazarus.
